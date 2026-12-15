@@ -1,13 +1,7 @@
-close_ticket=[]
-show_tickets=[]
-create_ticket=[]
-complete_delivery=[]
-show_deliveries=[]
-show_orders=[]
-create_order=[]
-update_stock=[]
-add_game=[]
-show_catalog=[]
+from catalog import show_catalog, add_game, update_stock
+from orders import create_order, show_orders
+from delivery import show_deliveries, complete_delivery
+from support import create_ticket, show_tickets, close_tick
 def menu():
     while True:
         "\n=========================================="
